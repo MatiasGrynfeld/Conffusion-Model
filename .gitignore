@@ -1,0 +1,10 @@
+# Compilación
+build/
+
+# Archivos temporales y del sistema
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db

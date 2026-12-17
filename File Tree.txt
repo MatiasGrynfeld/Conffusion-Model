@@ -1,0 +1,23 @@
+File Tree: Conffusion Model
+Generated on: 12/17/2026, 4:51:33 PM
+
+────────────────────────────────────────────────────────────────────────────────
+
+├── 📁 external/
+├── 📁 src/
+│   ├── 📁 math/
+│   │   ├── 📄 tensor.c
+│   │   └── ⚡ tensor.h
+│   ├── 📁 neural/
+│   └── 📄 main.c
+├── 📁 tests/
+│   ├── 📄 math.c
+│   ├── ⚡ math.h
+│   ├── 📄 tests.c
+│   └── ⚡ tests.h
+├── ⚙️ .gitignore
+├── 📄 File Tree.txt
+├── 📄 Makefile
+└── 📝 README.md
+
+────────────────────────────────────────────────────────────────────────────────
